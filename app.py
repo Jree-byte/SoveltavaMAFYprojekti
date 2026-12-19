@@ -15,11 +15,12 @@ st.title('Koiran hyppyytys')
 
 # LUETAAN TIEDOSTOT
 
+acc_url = 'https://raw.githubusercontent.com/Jree-byte/SoveltavaMAFYprojekti/main/Linear%20Acceleration.csv'
 
-acc_df = pd.read_csv('./Linear Acceleration.csv')
-gps_df = pd.read_csv('./Location.csv')
+gps_url = 'https://raw.githubusercontent.com/Jree-byte/SoveltavaMAFYprojekti/main/Location.csv'
 
-
+acc_df = pd.read_csv(acc_url)
+gps_df = pd.read_csv(gps_url)
 
 #  KIIHTYYVYYDEN KOMPONENTIT
 
